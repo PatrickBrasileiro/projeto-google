@@ -1,0 +1,103 @@
+.input-container {
+    display: flex;
+    width: 700px;
+    border: 1px solid #ddd;
+    border-radius: 30px;
+    padding: 8px 12px;
+    background-color: #ffffff;
+    margin: 0 auto;
+    align-items: center;
+}
+
+.input-container input {
+    border: none;
+    outline: none;
+    font-size: 16;
+    margin: 0 10px;
+    flex: 1;
+}
+
+.right-icons {
+    display: flex;
+    gap: 8px;
+
+}
+
+button {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    font-size: 18px;
+
+}
+
+.ia-btn {
+    border: 1px solid #ddd;
+    border-radius: 20px;
+    padding: 6px 12px;
+    background-color: #f1f1f1;
+}
+
+
+.btn-abaixo button {
+
+    display: inline;
+    align-items: center;
+    margin-top: 20px;
+    border: 1px solid #fff;
+    padding: 8px 12px;
+    background-color: #dfe0e0;
+    border-radius: 10px;
+}
+
+.btn-abaixo {
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+.img-google{
+        display: flex;
+        justify-content: center;
+         margin-top: 150px;
+         margin-bottom: 50px;
+        
+}
+
+.texto-superior{
+    display: flex;
+    gap: 20px;
+    justify-content: right;
+    font-size: 13px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-decoration: none;
+    line-height: 24px;
+    align-items: center;
+    
+}
+
+.texto-superior a{
+    text-decoration: none;
+    color: black;
+    cursor: pointer;
+}
+
+.texto-superior a:hover{
+    text-decoration: underline;
+}
+
+.google-app{
+    margin-top: 5px;
+}
+
+.fazer-login{
+    border: 1px solid #fff;
+    padding: 13px 12px;
+    background-color: #0b57d0;
+    border-radius: 30px;
+    color: white;
+    font-size: 14px;
+    text-align: center;
+
+}
